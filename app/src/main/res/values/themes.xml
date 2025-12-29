@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.QuizApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#4F46E5</item>      <!-- Indigo -->
+        <item name="colorSecondary">#22C55E</item>    <!-- Green -->
+        <item name="colorError">#EF4444</item>        <!-- Red -->
+        <item name="android:statusBarColor">#4F46E5</item>
+    </style>
+
+
+    <style name="Theme.Quiz_App" parent="Base.Theme.Quiz_App" />
+</resources>
